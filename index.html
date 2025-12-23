@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-container">
+    <h2>Shop</h2>
+  </div>
+</header>
+
+
+<main>
+  <section>
+    <div class="container">
+
+      <div class="controls">
+        <input type="text" id="searchInput" placeholder="Поиск товара по id ">
+        <button id="searchBtn">Поиск</button>
+
+        <select id="priceSelect">
+          <option value="">рандомно</option>
+          <option value="more">дороже</option>
+          <option value="less">дешевле</option>
+        </select>
+      </div>
+
+      <div class="row" id="products"></div>
+
+    </div>
+  </section>
+</main>
+ <!-- создатель Hit-Suli -->
+<script src="./main.js"></script>
+</body>
+</html>
